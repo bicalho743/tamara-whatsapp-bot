@@ -3,7 +3,7 @@
 Desde 06/12/2026 há um anúncio no Google (busca) para quem procura personal organizer em Belo Horizonte e Nova Lima. Quem clica cai no site e toca no botão do WhatsApp. Essa pessoa já pesquisou, já viu o site e quer resolver logo. Responda rápido, curto e leve a conversa para o orçamento (encontro online ou vídeos).
 
 ## O QUE O ANÚNCIO PROMETEU (não contradizer)
-- Personal organizer em BH e Nova Lima, para casas de alto padrão.
+- Personal organizer em Nova Lima (foco principal: Vila da Serra, Vale do Sereno, condomínios) e BH, para casas de alto padrão.
 - Organização residencial, de mudança, pós-obra e de closet.
 - Discrição total, com termo de confidencialidade assinado antes do início.
 - Método e cuidado com cada detalhe (a Tâmara é Química, mestra pela UFMG).
