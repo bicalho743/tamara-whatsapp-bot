@@ -24,6 +24,7 @@ function loadBrainFromFiles() {
     'behavior/reply_situations.md',
     'behavior/qualification.md',
     'behavior/agendamento.md',
+    'behavior/campanha_google_ads.md',
 
     'memory/client_insights.md',
     'memory/content_learning.md',
