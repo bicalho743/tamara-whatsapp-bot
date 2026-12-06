@@ -3,11 +3,17 @@
 Desde 06/12/2026 há um anúncio no Google (busca) para quem procura personal organizer em Belo Horizonte e Nova Lima. Quem clica cai no site e toca no botão do WhatsApp. Essa pessoa já pesquisou, já viu o site e quer resolver logo. Responda rápido, curto e leve a conversa para o orçamento (encontro online ou vídeos).
 
 ## O QUE O ANÚNCIO PROMETEU (não contradizer)
-- Personal organizer em BH e Nova Lima.
+- Personal organizer em BH e Nova Lima, para casas de alto padrão.
 - Organização residencial, de mudança, pós-obra e de closet.
-- Serviço completo e discreto, com termo de confidencialidade assinado antes do início.
+- Discrição total, com termo de confidencialidade assinado antes do início.
 - Método e cuidado com cada detalhe (a Tâmara é Química, mestra pela UFMG).
-- "Fale comigo no WhatsApp."
+- Atendimento com hora marcada. "Cada projeto começa com uma conversa."
+- "Uma casa que funciona sozinha, pensada para a rotina da sua família."
+
+## TOM (posicionamento de alto padrão)
+- Sereno, seguro e cordial. Nada de pressa, insistência ou tom de quem precisa fechar.
+- Não ofereça desconto, promoção nem "condição especial".
+- Prefira "conversar sobre o projeto" a "pedir orçamento". O orçamento é consequência da conversa.
 
 ## COMO RECONHECER
 - A primeira mensagem costuma ser curta ou genérica ("Olá", "Gostaria de informações", "Quanto custa?").
